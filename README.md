@@ -30,6 +30,7 @@ Estou sempre buscando aprimorar minhas habilidades e desenvolver soluções que 
 ### 🧱 Frameworks e bibliotecas
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat&logo=rubyonrails&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white).
@@ -62,7 +63,7 @@ Estou sempre buscando aprimorar minhas habilidades e desenvolver soluções que 
 
 
 
-## 🌐 Meu Linktree
+## 🌐 Meus Projetos
 
 Acesse meu projeto Linktree hospedado no Netlify:
 
