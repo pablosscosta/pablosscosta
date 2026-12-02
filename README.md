@@ -65,7 +65,7 @@ Estou sempre buscando aprimorar minhas habilidades e desenvolver soluções que 
 
 ## 🌐 Meus Projetos
 
-Acesse meu projeto Linktree hospedado no Netlify:
+Acesse meu portfolio hospedado no Netlify:
 
 🔗 [![Portfolio](https://img.shields.io/badge/Portfolio-9b8afb?logo=vercel&logoColor=white)](https://portfolio-pablosscosta.netlify.app/)
 
