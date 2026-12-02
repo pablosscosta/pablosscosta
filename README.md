@@ -2,7 +2,7 @@
 
 🎓 Formado em Ciência da Computação pela UFOPA (Universidade Federal do Oeste do Pará)  
 🛠️ Experiência com suporte técnico N1 e N2  
-💻 Desenvolvedor Backend com foco em Ruby on Rails
+💻 Desenvolvedor com foco em Ruby, Python e React
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=pablosscosta&layout=compact&langs_count=6&theme=dracula)
 
@@ -66,7 +66,7 @@ Estou sempre buscando aprimorar minhas habilidades e desenvolver soluções que 
 
 Acesse meu projeto Linktree hospedado no Netlify:
 
-🔗 [my-linktree-pablosscosta.netlify.app](https://my-linktree-pablosscosta.netlify.app)
+🔗 [![Portfolio](https://img.shields.io/badge/Portfolio-9b8afb?logo=vercel&logoColor=white)](https://portfolio-pablosscosta.netlify.app/)
 
 Nesta página você encontra meus principais links de contato, além de um portfólio com os projetos já publicados.
 
